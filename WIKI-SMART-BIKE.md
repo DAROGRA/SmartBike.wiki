@@ -35,9 +35,8 @@ Entre los requerimientos funcionales del sistema se encuentran:
 - Comunicación de la placa con los distintos periféricos mediante protcolos de comunicación estándar.
 
 ## Requerimientos no funcionales
-
-
-
+Los requerimientos no funcionales del sistema comprenden:
+- Interfaz amigable con el usuario, de fácil compresnsión y capaz de optimizar su experiencia en trayectos en bicicleta.
 
 
 ## Diagrama de bloques 
