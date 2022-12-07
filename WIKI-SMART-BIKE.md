@@ -50,12 +50,34 @@ Entre los requerimientos funcionales del sistema se encuentran:
 ## Datasheets
 ## Consumos de Corriente
 ## Diseño de PCB
+Para el diseño de la PCB se empleó el programa KiCad, mediante el cual se obtuvieron los siguientes resultados de cada una de las secciones de la PCB completa.
 ### sección de alimentación
+En la sección de alimentación se propueso el us de tres reguladores, dos de ellos de 5V a 3.3V, uno para alimentación de la ESP32 y otro para alimentación de otros periféricos, de  modo que no fuera necesario su uso permanente, y un regulador de 5V a 4.1V, ya que éste es el voltaje requerido para la operación del módulo SIM800L de acuerdo con sus especificaciones:
+![image](https://user-images.githubusercontent.com/60418323/206111526-d6cc1a9b-e4cc-47f2-b429-64a9e6cabeed.png)
+![image](https://user-images.githubusercontent.com/60418323/206111885-528935cf-ba19-4fef-a2d5-b87b858fbbee.png)
+![image](https://user-images.githubusercontent.com/60418323/206112675-26aae2c5-32c2-4ed2-8652-f4e6926abbb2.png)
+
+
 ### Seccion Luces Delanteras
+Para la luz delantera y las señales del joystick y la pantalla por I2C se empleó un conector RJ45, como se muestra en la imagen:
+![image](https://user-images.githubusercontent.com/60418323/206114310-1c640550-51ca-49b0-8c5a-2674cb1efb91.png)
+
 ### Seccion Luces Traseras
+Del mismo modo se realizó para las luces traseras y las señales del infrarrojo:
+![image](https://user-images.githubusercontent.com/60418323/206114597-a7004186-c50c-4019-9a31-333264411288.png)
+
 ### Seccion UART-USB
+Para la comunicación por UART para la programación de la tarjeta se empleó un modulo CP2104 y un puerto USB, cuyo diseño en el esquemático en KiCad fue:
+![image](https://user-images.githubusercontent.com/60418323/206115108-0208a8a0-a2c3-461f-b812-beb7e8b31638.png)
+
 ### Seccion LDR
+Para el módulo LDR se implementó un circuito cuya salida es 1 cuando está oscuro y 0 cuando está claro.
+![image](https://user-images.githubusercontent.com/60418323/206115583-d7b3fcea-ac0c-4388-ac86-f747a005910c.png)
+
 ### Seccion Acondicionamiento ESP
+Para el acondicionamiento de la ESP32 se consideraron aspectos como la disponibilidad de pines de acuerdo con la hoja de datos de la ESP32 y asegurar su asignación cuando se requieren tareas específicas, como la implementación de protocolos de comunicación como SPI o UART, además, se diseñaron otros requerimientos básicos como los botones de boot y reset para posibilitar la programación de la placa, un led de encendido y un led de programación para que el usuario pueda verificar con facilidad si la placa funciona apropiadamente.
+![image](https://user-images.githubusercontent.com/60418323/206117242-49583011-ac72-42b2-94dd-d451f3cb6e3e.png)
+
 ### Seccion Conectores Sensores
 ## Ruteo y consideraciones
 ## Pedido Placa
