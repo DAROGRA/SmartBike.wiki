@@ -112,7 +112,8 @@ Para la comunicación por UART para la programación de la tarjeta se empleó un
 
 ### Seccion LDR
 Para el módulo LDR se implementó un circuito cuya salida es 1 cuando está oscuro y 0 cuando está claro.
-![image](https://user-images.githubusercontent.com/60418323/206115583-d7b3fcea-ac0c-4388-ac86-f747a005910c.png)
+![image](https://user-images.githubusercontent.com/60418323/206149787-46877208-05c7-4ea2-8013-0da74372f98e.png)
+
 
 ### Seccion Acondicionamiento ESP
 Para el acondicionamiento de la ESP32 se consideraron aspectos como la disponibilidad de pines de acuerdo con la hoja de datos de la ESP32 y asegurar su asignación cuando se requieren tareas específicas, como la implementación de protocolos de comunicación como SPI o UART, además, se diseñaron otros requerimientos básicos como los botones de boot y reset para posibilitar la programación de la placa, un led de encendido y un led de programación para que el usuario pueda verificar con facilidad si la placa funciona apropiadamente.
