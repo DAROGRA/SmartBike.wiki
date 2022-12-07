@@ -64,6 +64,16 @@ Los requerimientos no funcionales del sistema comprenden:
 - Tira LED.
 ## Datasheets
 Lograt unaintdatasheet de cada componente se encuenctran al seguir el [vínculo](https://github.com/DAROGRA/SmartBike/tree/main/Datasheets).
+| Sensor/Modulo       | Nombre              | Datasheet                                                                                     |
+|---------------------|---------------------|-----------------------------------------------------------------------------------------------|
+| Modulo GPS          | NEO-6M v2           | https://www.tme.eu/Document/274aa97d7454f2dc99f0a8e6148999f0/NEO-6_DataSheet.pdf              |
+| Modulo RFID         | RC522               | http://www.handsontec.com/dataspecs/RC522.pdf                                                 |
+| Sensor distancia IR | INFRARROJO   SHARP  | https://global.sharp/products/device/lineup/data/pdf/datasheet/gp2y0a21yk_e.pdf               |
+| MÓDULO SENSOR LDR   | MÓDULO   SENSOR LDR | https://naylampmechatronics.com/sensores-luz-y-sonido/135-modulo-sensor-ldr.html              |
+| Modulo Sim          | Sim800l             | https://lastminuteengineers.com/sim800l-gsm-module-arduino-tutorial/                          |
+| ESP32               | ESP32­-WROVER­-B    | https://www.espressif.com/sites/default/files/documentation/esp32-wrover-b_datasheet_en.pdf   |
+| OLED                | 128 x   64 Graphic  | https://www.vishay.com/docs/37329/37329.pdf                                                   |
+| Luces               | Luces               |
 ## Consumos de Corriente
 | *Componente*                   | *Consumo de I(mA)* | *Voltaje de Operacion (V)* | *Tipo de comunicacion* |
 |----------------------------------|----------------------|------------------------------|--------------------------|
