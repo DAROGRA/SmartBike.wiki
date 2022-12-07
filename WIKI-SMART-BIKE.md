@@ -37,6 +37,7 @@ Entre los requerimientos funcionales del sistema se encuentran:
 ## Requerimientos no funcionales
 Los requerimientos no funcionales del sistema comprenden:
 - Interfaz amigable con el usuario, de fácil compresnsión y capaz de optimizar su experiencia en trayectos en bicicleta.
+- Implementar un modelo físico que evidencie el funcionamiento adecuado del sistema embebido.
 
 
 ## Diagrama de bloques 
@@ -49,7 +50,7 @@ Los requerimientos no funcionales del sistema comprenden:
 
 ## Componentes a usar
 ## Datasheets
-Los datasheet de cada componente se encuenctran al seguir el [vínculo](https://github.com/DAROGRA/SmartBike/tree/main/Datasheets).
+Lograt unaintdatasheet de cada componente se encuenctran al seguir el [vínculo](https://github.com/DAROGRA/SmartBike/tree/main/Datasheets).
 ## Consumos de Corriente
 | *Componente*                   | *Consumo de I(mA)* | *Voltaje de Operacion (V)* | *Tipo de comunicacion* |
 |----------------------------------|----------------------|------------------------------|--------------------------|
