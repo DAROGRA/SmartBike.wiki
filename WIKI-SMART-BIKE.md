@@ -20,7 +20,7 @@ Integrantes
 
 ## Descripción de la problemática
 
-La bicicleta es considerada un transporte eficiente y amigable con el medio ambiente, debido a esto en ciudades como Bogotá se ha convertido en el medio de transporte principal para muchas personas, llamando la atención tanto de criminales que buscan aprovecharse del amplio mercado, como de las empresas que buscan brindar soluciones en seguridad y comodidad. Sin embargo, las soluciones mencionadas anteriormente suelen ser costosas, además de estar integradas de forma forzada con un modelo de bicicleta en específicas, por ello el proyecto SmartBike busca brindar una alternativa económica para los usuarios de bicicleta, permitiendo les otorgar a una bicicleta normal las caracteríscas de una inteligente. 
+La bicicleta es considerada un transporte eficiente y amigable con el medio ambiente, debido a esto en ciudades como Bogotá se ha convertido en el medio de transporte principal para muchas personas, llamando la atención tanto de criminales que buscan aprovecharse del amplio mercado, como de las empresas que buscan brindar soluciones en seguridad y comodidad. Sin embargo, las soluciones mencionadas anteriormente suelen ser costosas, además de estar integradas de forma forzada con un modelo de bicicleta en específicas, por ello el proyecto SmartBike busca brindar una alternativa económica para los usuarios de bicicleta, permitiendoles otorgar a una bicicleta normal las caracteríscas de una inteligente. 
 
 
 ## Objetivos
@@ -40,7 +40,7 @@ Entre los requerimientos funcionales del sistema se encuentran:
 
 ## Requerimientos no funcionales
 Los requerimientos no funcionales del sistema comprenden:
-- Interfaz amigable con el usuario, de fácil compresnsión y capaz de optimizar su experiencia en trayectos en bicicleta.
+- Interfaz amigable con el usuario, de fácil comprensión y capaz de optimizar su experiencia en trayectos en bicicleta.
 - Implementar un modelo físico que evidencie el funcionamiento adecuado del sistema embebido.
 
 
@@ -89,39 +89,40 @@ Lograt unaintdatasheet de cada componente se encuenctran al seguir el [vínculo]
 ## Diseño de PCB
 Para el diseño de la PCB se empleó el programa KiCad, mediante el cual se obtuvieron los siguientes resultados de cada una de las secciones de la PCB completa.
 ### Sección de alimentación
-En la sección de alimentación se propueso el us de tres reguladores, dos de ellos de 5V a 3.3V, uno para alimentación de la ESP32 y otro para alimentación de otros periféricos, de  modo que no fuera necesario su uso permanente, y un regulador de 5V a 4.1V, ya que éste es el voltaje requerido para la operación del módulo SIM800L de acuerdo con sus especificaciones:
+En la sección de alimentación se propueso el uso de tres reguladores, dos de ellos de 5V a 3.3V, uno para alimentación de la ESP32 y otro para alimentación de otros periféricos, de  modo que no fuera necesario su uso permanente, y un regulador de 5V a 4.1V, ya que éste es el voltaje requerido para la operación del módulo SIM800L de acuerdo con sus especificaciones:
 
 ![image](https://user-images.githubusercontent.com/60418323/206111526-d6cc1a9b-e4cc-47f2-b429-64a9e6cabeed.png)
 ![image](https://user-images.githubusercontent.com/60418323/206111885-528935cf-ba19-4fef-a2d5-b87b858fbbee.png)
 ![image](https://user-images.githubusercontent.com/60418323/206112675-26aae2c5-32c2-4ed2-8652-f4e6926abbb2.png)
 
 
-### Seccion Luces Delanteras
+### Sección Luces Delanteras
 Para la luz delantera y las señales del joystick y la pantalla por I2C se empleó un conector RJ45, como se muestra en la imagen:
 
 ![image](https://user-images.githubusercontent.com/60418323/206114310-1c640550-51ca-49b0-8c5a-2674cb1efb91.png)
 
-### Seccion Luces Traseras
+### Sección Luces Traseras
 Del mismo modo se realizó para las luces traseras y las señales del infrarrojo:
 
 ![image](https://user-images.githubusercontent.com/60418323/206172372-6d94e077-81cb-4a68-bf74-b4e90ecca1de.png)
 
 
-### Seccion UART-USB
-Para la comunicación por UART para la programación de la tarjeta se empleó un modulo CP2104 y un puerto USB, cuyo diseño en el esquemático en KiCad fue:
+### Sección UART-USB
+Para la comunicación por UART para la programación de la tarjeta se empleó un modulo CP2104 y una entrada USB, cuyo diseño en el esquemático en KiCad fue:
+
 ![image](https://user-images.githubusercontent.com/60418323/206115108-0208a8a0-a2c3-461f-b812-beb7e8b31638.png)
 
-### Seccion LDR
+### Sección LDR
 Para el módulo LDR se implementó un circuito cuya salida es 1 cuando está oscuro y 0 cuando está claro.
 ![image](https://user-images.githubusercontent.com/60418323/206149787-46877208-05c7-4ea2-8013-0da74372f98e.png)
 
 
-### Seccion Acondicionamiento ESP
-Para el acondicionamiento de la ESP32 se consideraron aspectos como la disponibilidad de pines de acuerdo con la hoja de datos de la ESP32 y asegurar su asignación cuando se requieren tareas específicas, como la implementación de protocolos de comunicación como SPI o UART, además, se diseñaron otros requerimientos básicos como los botones de boot y reset para posibilitar la programación de la placa, un led de encendido y un led de programación para que el usuario pueda verificar con facilidad si la placa funciona apropiadamente.
+### Sección Acondicionamiento ESP
+Para el acondicionamiento de la ESP32 se consideraron aspectos como la disponibilidad de pines de acuerdo con su hoja de datos y asegurar su asignación cuando se requieren tareas específicas, como la implementación de protocolos de comunicación como SPI o UART, además, se diseñaron otros requerimientos básicos como los botones de boot y reset para posibilitar la programación de la placa, un led de encendido y un led de programación para que el usuario pueda verificar con facilidad si la placa funciona apropiadamente.
 ![image](https://user-images.githubusercontent.com/60418323/206117242-49583011-ac72-42b2-94dd-d451f3cb6e3e.png)
 
-### Seccion Conectores Sensores
-Para especificar las conexiones de otrso sensores se definieron las conexiones como se muestra a continuación:
+### Sección Conectores Sensores
+Para especificar las conexiones de otros sensores se definieron las conexiones como se muestra a continuación:
 
 ![image](https://user-images.githubusercontent.com/60418323/206119853-621306cc-e142-47a1-b4fe-0a44bf8b7206.png)
 
@@ -130,8 +131,9 @@ Al finalizar el diseño del esquemático se realiza el ruteo, y se observan sus 
 ![image](https://user-images.githubusercontent.com/60418323/206139542-93b75325-27c9-44ba-995b-9761a11847d2.png)
 ![image](https://user-images.githubusercontent.com/60418323/206139673-57c55540-9621-408f-b999-9a9f21980720.png)
 
-## Pedido Placa
-## Soldadura
+## Fabricación Placa
+La fabricación de la placa se realizó con la empresa JLC, el tiempo de llegada fue alrededor de 19 días debido a retrasos en la entrega, y el costo total fue de 12USD.
+
 ## Prueba de sensores con Arduino y ESP32
 Para comprobar el funcionamiento apropiado de los componentes se implementó un código sencillo en arduino para el módulo RFID, SIM800L y GPS.
 ### RFID
@@ -471,4 +473,5 @@ void updateSerial()
 Posteriormente se identificó que una posible solución al problema con el regulador inicial era que estaba siendo probado sin carga a la salida, la cual no es necesaria al usar el MIC5219 de acuerdo con las especificaciones de su hoja de datos.
 - El desarrollo del software, principalmente en la implementación de protocolos UART y SPI se dificultó debido a los pocos ejemplos existentes en RIOT, de manera que sólo fue posible ejecutar los programas de *periph/spi* cuyo máximo resultado obtenido fue el estado boot del RFID. 
 ## Recomendaciones 
-# Amense, quieranse, valorense y NO USEN RIOT PARA UART 
+- De acuerdo con la experiencia adquirida, no es recomendable la implementación de UART empleando RIOT considerando la reducida documentación que existe acerca de ello y las dificultades que esto puede desencadenar al comprometer la posibilidad de utilizar periféricos centrales que empleen este protocolo.
+- Al momento de la asignación de pines es necesario tener claridad sobre las limitaciones que presentan algunos de ellos para evitar realizar un diseño que posteriormente represente problemas en el desarrollo del proyecto.
