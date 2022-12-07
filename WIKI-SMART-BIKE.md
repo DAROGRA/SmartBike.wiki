@@ -15,7 +15,8 @@ Integrantes
 ![Screenshot](/Graficos/Logo.jpg)
 ## Descripción de la problemática
 
-Para este proyecto se plantea 
+La bicicleta es considerada un transporte eficiente y amigable con el medio ambiente, debido a esto en ciudades como Bogotá se ha convertido en el medio de transporte principal para muchas personas, llamando la atención tanto de criminales que buscan aprovecharse del amplio mercado, como de las empresas que buscan brindar soluciones en seguridad y comodidad. Sin embargo, las soluciones mencionadas anteriormente suelen ser costosas, además de estar integradas de forma forzada con un modelo de bicicleta en específicas, por ello el proyecto SmartBike busca brindar una alternativa económica para los usuarios de bicicleta, permitiendo les otorgar a una bicicleta normal las caracteríscas de una inteligente. 
+
 
 ## Objetivos
 ### General
