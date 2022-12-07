@@ -10,10 +10,42 @@ Integrantes
 
 
 
-</div></div>
 # Presentation
-
 [Presentation Proyecto SmartBike](https://docs.google.com/presentation/d/1Wavdeji-YGPG9GkNzC1Mdx-_66zhet7SxvWXSMgJCLU/edit?usp=sharing)
+![Screenshot](/Graficos/Logo.jpg)
+## Descripción de la problemática
 
-# Bloques
+Para este proyecto se plantea 
+
+## Objetivos
+### General
+### Especifico
+
+
+
+
+
+
+## Diagrama de bloques 
+
 ![]( https://github.com/DAROGRA/SmartBike/blob/main/Screenshot_2.png?raw=true)
+
+## Diagrama de flujo
+
+## Componentes a usar
+## Datasheets
+## Diseño de PCB
+### sección de alimentación
+### Seccion Luces Delanteras
+### Seccion Luces Traseras
+### Seccion UART-USB
+### Seccion LDR
+### Seccion Acondicionamiento ESP
+### Seccion Conectores Sensores
+## Ruteo y consideraciones
+## Pedido Placa
+## Soldadura
+## Prueba de sensores con Arduino y ESP32
+## Prueba de componentes en la placa
+## Diseños 3D
+## Montaje
