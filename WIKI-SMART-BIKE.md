@@ -53,6 +53,7 @@ Entre los requerimientos funcionales del sistema se encuentran:
 Para el diseño de la PCB se empleó el programa KiCad, mediante el cual se obtuvieron los siguientes resultados de cada una de las secciones de la PCB completa.
 ### sección de alimentación
 En la sección de alimentación se propueso el us de tres reguladores, dos de ellos de 5V a 3.3V, uno para alimentación de la ESP32 y otro para alimentación de otros periféricos, de  modo que no fuera necesario su uso permanente, y un regulador de 5V a 4.1V, ya que éste es el voltaje requerido para la operación del módulo SIM800L de acuerdo con sus especificaciones:
+
 ![image](https://user-images.githubusercontent.com/60418323/206111526-d6cc1a9b-e4cc-47f2-b429-64a9e6cabeed.png)
 ![image](https://user-images.githubusercontent.com/60418323/206111885-528935cf-ba19-4fef-a2d5-b87b858fbbee.png)
 ![image](https://user-images.githubusercontent.com/60418323/206112675-26aae2c5-32c2-4ed2-8652-f4e6926abbb2.png)
@@ -60,10 +61,12 @@ En la sección de alimentación se propueso el us de tres reguladores, dos de el
 
 ### Seccion Luces Delanteras
 Para la luz delantera y las señales del joystick y la pantalla por I2C se empleó un conector RJ45, como se muestra en la imagen:
+
 ![image](https://user-images.githubusercontent.com/60418323/206114310-1c640550-51ca-49b0-8c5a-2674cb1efb91.png)
 
 ### Seccion Luces Traseras
 Del mismo modo se realizó para las luces traseras y las señales del infrarrojo:
+
 ![image](https://user-images.githubusercontent.com/60418323/206114597-a7004186-c50c-4019-9a31-333264411288.png)
 
 ### Seccion UART-USB
