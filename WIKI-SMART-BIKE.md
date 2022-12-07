@@ -34,6 +34,7 @@ Para este proyecto se plantea
 
 ## Componentes a usar
 ## Datasheets
+## Consumos de Corriente
 ## Diseño de PCB
 ### sección de alimentación
 ### Seccion Luces Delanteras
