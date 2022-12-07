@@ -48,6 +48,7 @@ Entre los requerimientos funcionales del sistema se encuentran:
 
 ## Componentes a usar
 ## Datasheets
+Los datasheet de cada componente se encuenctran al seguir el [vínculo](https://github.com/DAROGRA/SmartBike/tree/main/Datasheets).
 ## Consumos de Corriente
 ## Diseño de PCB
 Para el diseño de la PCB se empleó el programa KiCad, mediante el cual se obtuvieron los siguientes resultados de cada una de las secciones de la PCB completa.
