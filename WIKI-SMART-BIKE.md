@@ -21,11 +21,13 @@ La bicicleta es considerada un transporte eficiente y amigable con el medio ambi
 ## Objetivos
 ### General
 Desarrollar un sistema portable que permita optimizar la experiencia de los usuarios y pueda ser utilizado en cualquier tipo de bicicleta.
-### Especificos
+### Específicos
 1. Diseñar un sistema integrando múltiples módulos de desarrollo basado en el microcontrolador SoC ESP32.
 2. Crear un prototipo en PCB reproducible, que integre todo el sistema.
 3. Realizar pruebas del prototipo diseñado.
 ## Requerimientos funcionales
+Entre los requerimientos funcionales del sistema se encuentran:
+1.
 ## Requerimientos no funcionales
 
 
