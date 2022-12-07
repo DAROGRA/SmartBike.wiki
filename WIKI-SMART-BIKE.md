@@ -466,4 +466,4 @@ void updateSerial()
 Posteriormente se identificó que una posible solución al problema con el regulador inicial era que estaba siendo probado sin carga a la salida, la cual no es necesaria al usar el MIC5219 de acuerdo con las especificaciones de su hoja de datos.
 - El desarrollo del software, principalmente en la implementación de protocolos UART y SPI se dificultó debido a los pocos ejemplos existentes en RIOT, de manera que sólo fue posible ejecutar los programas de *periph/spi* cuyo máximo resultado obtenido fue el estado boot del RFID. 
 ## Recomendaciones 
-# Amense, quieranse, valorense y NO USAR RIOT PARA UART 
+# Amense, quieranse, valorense y NO USEN RIOT PARA UART 
