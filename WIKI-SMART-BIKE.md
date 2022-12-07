@@ -194,6 +194,228 @@ void loop() {
   return(true);
 }
 ```
+### SIM800L
+Para la prueba de éste módulo se emplearon dos códigos, uno para realizar llamadas y otro para enviar mensajes.
+#### Para llamadas:
+```
+ #include <SoftwareSerial.h>  //Incluir Libreria SoftwareSerial
+
+ SoftwareSerial MOD_SIM800L(7, 8); // Se declaran los pines del arduino uno D7 y D8
+                                   //(RX Del Modulo SIM800l), (TX Del Modulo SIM800l)
+
+ void setup(){
+  Serial.begin(115200);
+  MOD_SIM800L.begin(115200);
+ }
+
+  void loop(){
+  
+   if (MOD_SIM800L.available()){         // Obtiene el número de bytes (caracteres) disponibles 
+     Serial.write(MOD_SIM800L.read());   // para su lectura desde el puerto serie.
+   }
+  
+   if (Serial.available()){
+    while(Serial.available()) {
+     MOD_SIM800L.write(Serial.read());
+    }
+     MOD_SIM800L.println();
+   }
+}
+```
+#### Para mensajes:
+```
+  
+#include <SoftwareSerial.h>
+  
+//Pulsador para enviar el Mensaje
+#define SIM800_PULSADOR 9
+
+int contador = 0;
+ 
+//Se declara los pines en el arduino Uno
+SoftwareSerial MOD_SIM800L(7, 8);
+ 
+void setup() {
+  //Se establece la velocidad para el puerto serie
+  Serial.begin(115200);
+  while(!Serial);
+   
+  //Velocidad de trabajo entre el Arduino Uno y el Modulo SIM800L
+  MOD_SIM800L.begin(115200);
+  delay(1000);
+ 
+  pinMode (SIM800_PULSADOR, INPUT);
+ }
+ 
+void loop() {
+
+  if((digitalRead(SIM800_PULSADOR) == 1)&&(contador == 0)){
+  Serial.println("Configuracion Completa!");
+  Serial.println("Enviando SMS...");
+   
+  //Se establece el formato de SMS en ASCII
+  MOD_SIM800L.write("AT+CMGF=1\r\n");
+  delay(1000);
+ 
+  //Enviar comando para un nuevos SMS al numero establecido
+  MOD_SIM800L.write("AT+CMGS=\"3163541550\"\r\n");
+  delay(1000);
+   
+  //Enviar contenido del SMS
+  MOD_SIM800L.write("Holauwu");
+  delay(1000);
+   
+  //Enviar Ctrl+Z 
+  MOD_SIM800L.write((char)26);
+  delay(1000);
+     
+  Serial.println("Mensaje enviado!");
+  }
+}
+```
+
+### GPS
+
+Para el módulo GPS el código empleado para obtener las coordenadas en tiempo real es:
+```
+#include <TinyGPSPlus.h>
+
+
+// The TinyGPSPlus object
+
+
+TinyGPSPlus gps;
+
+
+void setup() {
+
+
+  Serial.begin(9600);
+
+
+  Serial2.begin(9600);
+
+
+  delay(3000);
+
+
+}
+
+
+void loop() {
+
+
+  //updateSerial();
+
+
+  while (Serial2.available() > 0)
+
+
+    if (gps.encode(Serial2.read()))
+
+
+      displayInfo();
+
+
+  if (millis() > 5000 && gps.charsProcessed() < 10)
+
+
+  {
+
+
+    Serial.println(F("No GPS detected: check wiring."));
+
+
+    while (true);
+
+
+  }
+
+
+}
+
+
+void displayInfo()
+
+
+{
+
+
+  Serial.print(F("Location: "));
+
+
+  if (gps.location.isValid()){
+
+
+    Serial.print("Lat: ");
+
+
+    Serial.print(gps.location.lat(), 6);
+
+
+    Serial.print(F(","));
+
+
+    Serial.print("Lng: ");
+
+
+    Serial.print(gps.location.lng(), 6);
+
+
+    Serial.println();
+
+
+  }  
+
+
+  else
+
+
+  {
+
+
+    Serial.print(F("INVALID"));
+
+
+  }
+
+
+}
+
+
+void updateSerial()
+
+
+{
+
+
+  delay(500);
+
+
+  while (Serial.available())
+
+
+  {
+
+
+    Serial2.write(Serial.read());//Forward what Serial received to Software Serial Port
+
+
+  }
+
+
+  while (Serial2.available())
+
+
+  {
+
+
+    Serial.write(Serial2.read());//Forward what Software Serial received to Serial Port
+
+  }
+  }
+```
+
 ## Prueba de componentes en la placa
 ## Diseños 3D
 ## Montaje
