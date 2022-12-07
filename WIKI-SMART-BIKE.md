@@ -50,6 +50,17 @@ Entre los requerimientos funcionales del sistema se encuentran:
 ## Datasheets
 Los datasheet de cada componente se encuenctran al seguir el [vínculo](https://github.com/DAROGRA/SmartBike/tree/main/Datasheets).
 ## Consumos de Corriente
+| *Componente*                   | *Consumo de I(mA)* | *Voltaje de Operacion (V)* | *Tipo de comunicacion* |
+|----------------------------------|----------------------|------------------------------|--------------------------|
+| ESP32­-WROVER­-B                 |          240         |              3,3             |            --            |
+| NEO-6M v2 (Gps)                  |          95          |              3,3             |           Uart           |
+| MÓDULO SENSOR LDR                |          50          |              3,3             |           Gpio           |
+| GP2YOA21YKOF (sensor proximidad) |          30          |               5              |            ADC           |
+| lCC 128x64 (pantalla)            |          330         |               5              |            I2c           |
+| Tira led                         |          480         |               5              |           Gpio           |
+| Aro led                          |          700         |               5              |           Gpio           |
+| RFID                             |          28          |              3,3             |            Spi           |
+| sim                              |          200         |              4.1             |           Uart           |
 ## Diseño de PCB
 Para el diseño de la PCB se empleó el programa KiCad, mediante el cual se obtuvieron los siguientes resultados de cada una de las secciones de la PCB completa.
 ### sección de alimentación
