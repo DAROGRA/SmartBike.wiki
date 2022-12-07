@@ -78,7 +78,7 @@ Lograt unaintdatasheet de cada componente se encuenctran al seguir el [vínculo]
 | sim                              |          200         |              4.1             |           Uart           |
 ## Diseño de PCB
 Para el diseño de la PCB se empleó el programa KiCad, mediante el cual se obtuvieron los siguientes resultados de cada una de las secciones de la PCB completa.
-### sección de alimentación
+### Sección de alimentación
 En la sección de alimentación se propueso el us de tres reguladores, dos de ellos de 5V a 3.3V, uno para alimentación de la ESP32 y otro para alimentación de otros periféricos, de  modo que no fuera necesario su uso permanente, y un regulador de 5V a 4.1V, ya que éste es el voltaje requerido para la operación del módulo SIM800L de acuerdo con sus especificaciones:
 
 ![image](https://user-images.githubusercontent.com/60418323/206111526-d6cc1a9b-e4cc-47f2-b429-64a9e6cabeed.png)
@@ -114,6 +114,10 @@ Para especificar las conexiones de otrso sensores se definieron las conexiones c
 ![image](https://user-images.githubusercontent.com/60418323/206119853-621306cc-e142-47a1-b4fe-0a44bf8b7206.png)
 
 ## Ruteo y consideraciones
+Al finalizar el diseño del esquemático se realiza el ruteo, y se observan sus resultados y los del visor 3D.
+![image](https://user-images.githubusercontent.com/60418323/206139542-93b75325-27c9-44ba-995b-9761a11847d2.png)
+![image](https://user-images.githubusercontent.com/60418323/206139673-57c55540-9621-408f-b999-9a9f21980720.png)
+
 ## Pedido Placa
 ## Soldadura
 ## Prueba de sensores con Arduino y ESP32
