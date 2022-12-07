@@ -10,7 +10,11 @@ Integrantes
 
 
 
-# Presentation
+# Presentación
+
+![image](https://user-images.githubusercontent.com/60418323/206137256-6f54b570-bdcd-4455-b757-5689dc826fdd.png)
+
+
 [Presentation Proyecto SmartBike](https://docs.google.com/presentation/d/1Wavdeji-YGPG9GkNzC1Mdx-_66zhet7SxvWXSMgJCLU/edit?usp=sharing)
 
 
@@ -49,6 +53,15 @@ Los requerimientos no funcionales del sistema comprenden:
 
 
 ## Componentes a usar
+- ESP32 wrover b.
+- SIM800L.
+- GPS NEO 6M v2.
+- RFID RC522.
+- Sensor LDR.
+- Sensor proximidad GP2YOA21YKOF.
+- Pantalla I2C 128x64.
+- LED de potencia.
+- Tira LED.
 ## Datasheets
 Lograt unaintdatasheet de cada componente se encuenctran al seguir el [vínculo](https://github.com/DAROGRA/SmartBike/tree/main/Datasheets).
 ## Consumos de Corriente
