@@ -51,3 +51,6 @@ Para este proyecto se plantea
 ## Diseños 3D
 ## Montaje
 ## Brochure
+## Problemas
+## Recomendaciones 
+# NO USAR RIOT PARA UART
