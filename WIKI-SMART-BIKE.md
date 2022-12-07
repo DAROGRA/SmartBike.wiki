@@ -28,7 +28,7 @@ Desarrollar un sistema portable que permita optimizar la experiencia de los usua
 ## Requerimientos funcionales
 Entre los requerimientos funcionales del sistema se encuentran:
 
-1.
+-
 ## Requerimientos no funcionales
 
 
