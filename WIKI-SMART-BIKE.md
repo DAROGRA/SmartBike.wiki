@@ -104,7 +104,8 @@ Para la luz delantera y las señales del joystick y la pantalla por I2C se emple
 ### Seccion Luces Traseras
 Del mismo modo se realizó para las luces traseras y las señales del infrarrojo:
 
-![image](https://user-images.githubusercontent.com/60418323/206114597-a7004186-c50c-4019-9a31-333264411288.png)
+![image](https://user-images.githubusercontent.com/60418323/206172372-6d94e077-81cb-4a68-bf74-b4e90ecca1de.png)
+
 
 ### Seccion UART-USB
 Para la comunicación por UART para la programación de la tarjeta se empleó un modulo CP2104 y un puerto USB, cuyo diseño en el esquemático en KiCad fue:
