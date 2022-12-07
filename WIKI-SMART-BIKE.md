@@ -49,3 +49,4 @@ Para este proyecto se plantea
 ## Prueba de componentes en la placa
 ## Diseños 3D
 ## Montaje
+## Brochure
