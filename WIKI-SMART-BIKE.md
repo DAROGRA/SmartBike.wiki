@@ -435,5 +435,7 @@ void updateSerial()
 ## Montaje
 ## Brochure
 ## Problemas
+- El regulador de voltaje SPX3819M5-L-3-3 no funcionó apropiadamente, dado que el voltaje de salida fue siempre muy cercano a cero, a pesar de que se realizaron varias pruebas cambiando el regulador, los valores de los componentes de capacitancia y resistencia y la configuración en que se emplearon. Como solución, se optó por cambiar el regulador a un MIC5219, que tambián entregaba 3.3V y 500mA, y con el cual se obtuvo un comportamiento satisfactorio sin modificaciones al circuito original.
+- El desarrollo del software, principalmente en la implementación de protocolos UART y SPI se dificultó debido a los pocos ejemplos existentes en RIOT, de manera que sólo fue posible ejecutar los programas de *periph/spi cuyo máximo resultado obtenido fue el estado boot del RFID. 
 ## Recomendaciones 
 # NO USAR RIOT PARA UART
