@@ -20,6 +20,7 @@ La bicicleta es considerada un transporte eficiente y amigable con el medio ambi
 
 ## Objetivos
 ### General
+
 ### Especifico
 ## Requerimientos funcionales
 ## Requerimientos no funcionales
