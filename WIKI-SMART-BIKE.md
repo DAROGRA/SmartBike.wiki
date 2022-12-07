@@ -28,7 +28,11 @@ Desarrollar un sistema portable que permita optimizar la experiencia de los usua
 ## Requerimientos funcionales
 Entre los requerimientos funcionales del sistema se encuentran:
 
--
+- Sistema de alimentación de bajo consumo, que asegure una buena autonomía con baterías.
+- Uso de un sistema operativo de tiempo real para el funcionamiento del dispositivo.
+- Montaje del dispositivo en un circuito impreso.
+- Comunicación de la placa con los distintos periféricos mediante protcolos de comunicación estándar.
+
 ## Requerimientos no funcionales
 
 
