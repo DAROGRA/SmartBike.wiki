@@ -20,7 +20,8 @@ Para este proyecto se plantea
 ## Objetivos
 ### General
 ### Especifico
-
+## Requerimientos funcionales
+## Requerimientos no funcionales
 
 
 
