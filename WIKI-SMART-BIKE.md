@@ -41,10 +41,12 @@ Entre los requerimientos funcionales del sistema se encuentran:
 
 
 ## Diagrama de bloques 
+![image](https://user-images.githubusercontent.com/60418323/206125311-be6466a4-2bf1-49e7-b009-8d5529135d44.png)
 
-![]( https://github.com/DAROGRA/SmartBike/blob/main/Screenshot_2.png?raw=true)
 
 ## Diagrama de flujo
+![image](https://user-images.githubusercontent.com/60418323/206125215-e9e7fcd5-a23b-48d7-bc83-af0f8edd1d11.png)
+
 
 ## Componentes a usar
 ## Datasheets
