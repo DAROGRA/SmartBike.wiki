@@ -82,6 +82,10 @@ Para el acondicionamiento de la ESP32 se consideraron aspectos como la disponibi
 ![image](https://user-images.githubusercontent.com/60418323/206117242-49583011-ac72-42b2-94dd-d451f3cb6e3e.png)
 
 ### Seccion Conectores Sensores
+Para especificar las conexiones de otrso sensores se definieron las conexiones como se muestra a continuación:
+
+![image](https://user-images.githubusercontent.com/60418323/206119853-621306cc-e142-47a1-b4fe-0a44bf8b7206.png)
+
 ## Ruteo y consideraciones
 ## Pedido Placa
 ## Soldadura
