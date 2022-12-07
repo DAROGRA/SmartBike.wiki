@@ -470,7 +470,6 @@ void updateSerial()
 
 ## Brochure
 ![Brochure Embebidos](https://user-images.githubusercontent.com/60418323/206204106-77b36d36-89f5-4fa4-a089-5cd93d20dd7a.png)
-re
 
 ## Problemas
 - El regulador de voltaje SPX3819M5-L-3-3 no funcionó apropiadamente, dado que el voltaje de salida fue siempre muy cercano a cero, a pesar de que se realizaron varias pruebas cambiando el regulador, los valores de los componentes de capacitancia y resistencia y la configuración en que se emplearon. Como solución, se optó por cambiar el regulador a un MIC5219, que también entregaba 3.3V y 500mA, y con el cual se obtuvo un comportamiento satisfactorio sin modificaciones al circuito original.
