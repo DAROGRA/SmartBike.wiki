@@ -468,7 +468,7 @@ void updateSerial()
 ![image](https://user-images.githubusercontent.com/60418323/206193920-cddc9a24-3c16-479e-8508-960817a2a55b.png)
 
 
-## Brochu
+## Brochure
 ![Brochure Embebidos](https://user-images.githubusercontent.com/60418323/206204106-77b36d36-89f5-4fa4-a089-5cd93d20dd7a.png)
 re
 
