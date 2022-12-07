@@ -1,10 +1,12 @@
 Welcome to the SmartBike wiki!
 
 Integrantes
-Giselle Alejandra Mojica Rodriguez
-Carlos Julian Furnieles Chipagra
-Daniel Andres Rojas Granados
-Johan Elias Quiroga Quintero
+* Giselle Alejandra Mojica Rodriguez
+* Carlos Julian Furnieles Chipagra
+* Daniel Andres Rojas Granados
+* Johan Elias Quiroga Quintero
+
+
 
 
 
