@@ -460,6 +460,9 @@ void updateSerial()
 
 ## Prueba de componentes en la placa
 ## Diseños 3D
+
+![image](https://user-images.githubusercontent.com/60418323/206158208-82844e32-2c18-41fb-9c13-4a71fe04084d.png)
+
 ## Montaje
 ## Brochure
 ## Problemas
